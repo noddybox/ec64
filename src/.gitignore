@@ -1,0 +1,8 @@
+ec64
+*.o
+*.brk
+*.bin
+core
+depend.mak
+debug.txt
+trace

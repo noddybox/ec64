@@ -1,0 +1,37 @@
+# This file is read from $HOME/.ec64
+
+# Path to the Commodore 64 KERNEL ROM.  Defaults to ./kernel.rom
+kernel_path		/path/to/kernel.rom
+
+# Path to the Commodore 64 BASIC ROM.  Defaults to ./basic.rom
+basic_path		/path/to/basic.rom
+
+# Path to the Commodore 64 CHARGEN ROM.  Defaults to ./chargen.rom
+basic_path		/path/to/chargen.rom
+
+# Path where tape files are located for loading.  Defaults to the current
+# directory
+tapedir			/path/to/tape_files
+
+# Path where disk files are located for loading.  Defaults to the current
+# directory
+diskdir			/path/to/disk_files
+
+# Whether to emulate a PAL (1) or NTSC (0) Commodore 64.  Defaults to pal.
+pal			1
+
+# Default joystick port (1 or 2).  Defaults to 2.  Can be changed at runtime.
+joystick_port		2
+
+# 1 for fullscreen, 0 for windowed.  Defaults to windowed
+fullscreen		0
+
+# An integer scale ratio.  Defaults to 1.
+scale			1
+
+# The volume of generated sound in the range 0 to 63.
+volume			16
+
+# Where to store the trace file if using the trace option in the memory menu.
+# Defaults to ./trace
+trace_file		./trace
